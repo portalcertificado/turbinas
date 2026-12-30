@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
+        const tagManager = document.createElement('script');
+        tagManager.async = true;
+        tagManager.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PG6PR6R3';
+        document.head.appendChild(tagManager);
+        document.addEventListener('click', function(event) {
+            const link = event.target.closest('a[href^="https://wa.me/"]');
+            if (link) window.dataLayer.push({event: 'clique_whatsapp'});
+        }, true);
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JF Turbos | Turbinas para Caminhões Pesados</title>
@@ -36,6 +48,7 @@
     </style>
 </head>
 <body class="bg-gray-50 text-gray-900">
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PG6PR6R3" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
 
     <!-- Header / Nav -->
     <header class="bg-industrial text-white sticky top-0 z-50 shadow-md">
@@ -622,7 +635,7 @@
                 </article>
                 <article class="bg-white p-6 rounded-xl border border-gray-200 flex gap-4">
                     <div class="text-accent shrink-0"><i data-lucide="wrench" class="w-9 h-9"></i></div>
-                    <div><h3 class="font-bold text-xl mb-2">Componentes e recuperação</h3><p class="text-gray-600 leading-relaxed">Soluções de reposição e recuperação de turbinas, mediante avaliação da peça e das condições de funcionamento.</p></div>
+                    <div><h3 class="font-bold text-xl mb-2">Componentes para turbinas</h3><p class="text-gray-600 leading-relaxed">Consulte as peças de reposição disponíveis para o motor do seu caminhão.</p></div>
                 </article>
             </div>
         </div>
@@ -713,7 +726,7 @@
                     </article>
                     <article id="servicos" class="bg-white p-5 rounded-xl border border-gray-200 flex gap-3">
                         <i data-lucide="settings" class="text-accent w-7 h-7 shrink-0"></i>
-                        <div><h3 class="font-bold mb-1">Serviços especializados</h3><p class="text-sm text-gray-600 leading-relaxed">Avaliação de componentes e alternativas de recuperação quando aplicáveis.</p></div>
+                        <div><h3 class="font-bold mb-1">Peças de reposição</h3><p class="text-sm text-gray-600 leading-relaxed">Consulte a compatibilidade dos componentes com a sua turbina.</p></div>
                     </article>
                     <article id="garantia" class="bg-white p-5 rounded-xl border border-gray-200 flex gap-3">
                         <i data-lucide="shield-check" class="text-accent w-7 h-7 shrink-0"></i>
@@ -775,10 +788,10 @@
                 </details>
                 <details class="group bg-white p-6 rounded-xl shadow-sm cursor-pointer">
                     <summary class="font-bold text-lg list-none flex justify-between items-center">
-                        Fazem recuperação de turbinas?
+                        Vocês vendem componentes para turbinas?
                         <i data-lucide="chevron-down" class="group-open:rotate-180 transition-transform"></i>
                     </summary>
-                    <p class="mt-4 text-gray-600">Sim. A JF Turbos também oferece serviços especializados de recuperação e componentes, conforme avaliação técnica.</p>
+                    <p class="mt-4 text-gray-600">Sim. Informe o modelo do caminhão e do motor para consultar as peças disponíveis.</p>
                 </details>
                 <details class="group bg-white p-6 rounded-xl shadow-sm cursor-pointer">
                     <summary class="font-bold text-lg list-none flex justify-between items-center">
@@ -817,7 +830,7 @@
                         <div class="bg-accent text-black font-black px-2 py-1 rounded text-sm">JF TURBOS</div>
                     </div>
                     <p class="text-sm leading-relaxed mb-4">
-                        Turbinas de linha pesada, componentes e serviços de recuperação especializados para caminhões.
+                        Venda de turbinas e componentes para caminhões pesados em todo o Brasil.
                         Atendimento a caminhoneiros, frotas e empresas de transporte desde 2017.
                     </p>
                     <p class="text-sm">Enviamos para todo o Brasil sob consulta.</p>
