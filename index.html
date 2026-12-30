@@ -1,16 +1,33 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18666534143"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
-        const tagManager = document.createElement('script');
-        tagManager.async = true;
-        tagManager.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PG6PR6R3';
-        document.head.appendChild(tagManager);
+        function gtag(){window.dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'AW-18666534143');
         document.addEventListener('click', function(event) {
             const link = event.target.closest('a[href^="https://wa.me/"]');
-            if (link) window.dataLayer.push({event: 'clique_whatsapp'});
+            if (!link || event.defaultPrevented) return;
+            const dados = {
+                send_to: 'AW-18666534143/42ObCOnn3NgdEP_p8sRF',
+                value: 1.0,
+                currency: 'BRL'
+            };
+            if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && (!link.target || link.target === '_self')) {
+                event.preventDefault();
+                const url = link.href;
+                let aberto = false;
+                dados.event_callback = function(){
+                    if (aberto) return;
+                    aberto = true;
+                    window.location.href = url;
+                };
+                dados.event_timeout = 1000;
+                setTimeout(dados.event_callback, 1000);
+            }
+            gtag('event', 'conversion', dados);
         }, true);
     </script>
     <meta charset="UTF-8">
@@ -19,7 +36,7 @@
     <!-- CONFIGURAÇÃO DO WHATSAPP: altere somente o número abaixo.
          Use o código do país + DDD + número, sem o sinal de +. Ex.: 5511999999999. -->
     <script>
-        const WHATSAPP_NUMERO = "34285681";
+        const WHATSAPP_NUMERO = "5511980417758";
 
         function gerarLinkWhatsApp(mensagem = "Quero mais informações") {
             const numero = WHATSAPP_NUMERO.replace(/\D/g, "");
@@ -48,7 +65,6 @@
     </style>
 </head>
 <body class="bg-gray-50 text-gray-900">
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PG6PR6R3" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
 
     <!-- Header / Nav -->
     <header class="bg-industrial text-white sticky top-0 z-50 shadow-md">
